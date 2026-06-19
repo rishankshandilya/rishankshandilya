@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi 👋, I'm Rishank Shandilya
 
-<!--
-**rishankshandilya/rishankshandilya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BCA Student at MP Sinha Science College (BRABU)
 
-Here are some ideas to get you started:
+💻 Aspiring Software Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📊 Learning Power BI, Java, Python, JavaScript, Git & GitHub
+
+🌱 Currently strengthening my programming fundamentals and working towards becoming a Full-Stack Developer.
+
+## Skills
+
+- C
+- C++
+- Java (Basic)
+- Python (Basic)
+- JavaScript (Basic)
+- HTML5
+- CSS3
+- SQL
+- Power BI
+- Git
+- GitHub
+
+## Connect with me
+
+- LinkedIn: https://www.linkedin.com/in/rishank-shandilya-50b284398
+- Email: shandilya816@gmail.com
